@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STOMA DENT — Estetik & Müasir Diş Klinikası | Bakı</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #FFFFFF;
+            --bg-soft: #F8FAFC;
+            --bg-elevated: #F1F5F9;
+            --text-primary: #0B1220;
+            --text-secondary: #475569;
+            --text-muted: #94A3B8;
+            --brand-crimson: #C81E2B;
+            --brand-crimson-hover: #A61622;
+            --brand-crimson-soft: rgba(200, 30, 43, 0.08);
+            --slate-dark: #0F172A;
+            --border-subtle: rgba(15, 23, 42, 0.08);
+            --border-strong: rgba(15, 23, 42, 0.14);
+            --shadow-xs: 0 2px 8px rgba(15, 23, 42, 0.03);
+            --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.06);
+            --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.10);
+            --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+            --radius-xl: 24px;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .heading-font {
+            font-family: 'Plus Jakarta Sans', 'Manrope', sans-serif;
+            letter-spacing: -0.025em;
+            line-height: 1.15;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* Top Info Bar */
+        .top-bar {
+            background: var(--slate-dark);
+            color: #E2E8F0;
+            font-size: 13px;
+            padding: 9px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .top-bar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .top-meta {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        .top-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: #CBD5E1;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 120;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border-subtle);
+            transition: box-shadow 0.3s var(--ease-smooth);
+        }
+
+        header.scrolled {
+            box-shadow: var(--shadow-xs);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 82px;
+            gap: 16px;
+        }
+
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            cursor: pointer;
+            transition: transform 0.25s var(--ease-smooth);
+        }
+
+        .logo-box:hover {
+            transform: translateY(-1px);
+        }
+
+        .logo-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: linear-gradient(145deg, #FFFFFF 0%, #F1F5F9 100%);
+            border: 1px solid var(--border-strong);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .logo-words {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 20px;
+            letter-spacing: 0.02em;
+            line-height: 1;
+        }
+
+        .logo-title span {
+            color: var(--brand-crimson);
+        }
+
+        .logo-caption {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.24em;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            margin-top: 4px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            background: var(--bg-soft);
+            padding: 5px;
+            border-radius: 999px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .nav-tab {
+            border: none;
+            background: transparent;
+            padding: 9px 18px;
+            border-radius: 999px;
+            font-family: inherit;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.28s var(--ease-smooth);
+            white-space: nowrap;
+        }
+
+        .nav-tab:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-tab.active {
+            background: #FFFFFF;
+            color: var(--brand-crimson);
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.07);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Language Switcher */
+        .lang-switcher {
+            display: inline-flex;
+            align-items: center;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 3px;
+            gap: 2px;
+        }
+
+        .lang-btn {
+            border: none;
+            background: transparent;
+            padding: 6px 10px;
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.22s var(--ease-smooth);
+        }
+
+        .lang-btn:hover {
+            color: var(--text-primary);
+        }
+
+        .lang-btn.active {
+            background: #FFFFFF;
+            color: var(--brand-crimson);
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+        }
+
+        .btn-red {
+            background: var(--brand-crimson);
+            color: #FFFFFF;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 13px;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 18px rgba(200, 30, 43, 0.22);
+            transition: all 0.28s var(--ease-smooth);
+            white-space: nowrap;
+        }
+
+        .btn-red:hover {
+            background: var(--brand-crimson-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(200, 30, 43, 0.30);
+        }
+
+        .btn-red:active {
+            transform: translateY(0);
+        }
+
+        .btn-ghost {
+            background: #FFFFFF;
+            color: var(--text-primary);
+            border: 1px solid var(--border-strong);
+            padding: 12px 20px;
+            border-radius: 13px;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.28s var(--ease-smooth);
+            white-space: nowrap;
+        }
+
+        .btn-ghost:hover {
+            background: var(--bg-soft);
+            border-color: var(--text-primary);
+            transform: translateY(-1px);
+        }
+
+        /* Smooth Page Transitions */
+        .view-section {
+            display: none;
+            opacity: 0;
+            transform: translateY(14px);
+        }
+
+        .view-section.active {
+            display: block;
+            animation: smoothReveal 0.48s var(--ease-smooth) forwards;
+        }
+
+        @keyframes smoothReveal {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scroll Reveal Elements */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s var(--ease-smooth), transform 0.65s var(--ease-smooth);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Highlights Strip */
+        .highlights-strip {
+            padding: 24px 0 14px;
+            border-bottom: 1px solid var(--border-subtle);
+            background: linear-gradient(180deg, var(--bg-soft) 0%, #FFFFFF 100%);
+        }
+
+        .highlights-row {
+            display: flex;
+            gap: 28px;
+            overflow-x: auto;
+            padding: 4px 4px 10px;
+            scrollbar-width: none;
+        }
+
+        .highlights-row::-webkit-scrollbar {
+            display: none;
+        }
+
+        .highlight-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 9px;
+            min-width: 88px;
+            cursor: pointer;
+            transition: transform 0.28s var(--ease-smooth);
+        }
+
+        .highlight-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .highlight-ring {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            padding: 2.5px;
+            background: linear-gradient(135deg, var(--brand-crimson) 0%, #F43F5E 50%, #CBD5E1 100%);
+            box-shadow: var(--shadow-xs);
+            transition: transform 0.35s var(--ease-smooth), box-shadow 0.35s var(--ease-smooth);
+        }
+
+        .highlight-item:hover .highlight-ring {
+            transform: scale(1.06);
+            box-shadow: 0 10px 22px rgba(200, 30, 43, 0.16);
+        }
+
+        .highlight-circle {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--brand-crimson);
+            border: 2.5px solid #FFFFFF;
+        }
+
+        .highlight-label {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-align: center;
+        }
+
+        /* Hero Bento */
+        .hero-bento {
+            padding: 40px 0 80px;
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1.24fr 0.76fr;
+            gap: 26px;
+        }
+
+        .bento-main {
+            background: radial-gradient(circle at top right, rgba(200, 30, 43, 0.045), transparent 55%), var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-xl);
+            padding: 52px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .clinic-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            padding: 8px 15px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--brand-crimson);
+            width: fit-content;
+            margin-bottom: 26px;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .bento-main h1 {
+            font-size: clamp(36px, 4.3vw, 54px);
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+        }
+
+        .bento-main h1 em {
+            font-style: normal;
+            color: var(--brand-crimson);
+        }
+
+        .bento-main p {
+            font-size: 16.5px;
+            color: var(--text-secondary);
+            max-width: 550px;
+            margin-bottom: 34px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 40px;
+        }
+
+        .address-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-subtle);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .bento-side {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .side-photo-card {
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            position: relative;
+            flex: 1;
+            min-height: 310px;
+            border: 1px solid var(--border-subtle);
+            box-shadow: var(--shadow-md);
+        }
+
+        .side-photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s var(--ease-smooth);
+        }
+
+        .side-photo-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .side-photo-badge {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            right: 16px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            padding: 16px 20px;
+            border-radius: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-md);
+        }
+
+        .side-stat-card {
+            background: linear-gradient(145deg, #0F172A 0%, #1E293B 100%);
+            color: #FFFFFF;
+            border-radius: var(--radius-xl);
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .stat-num {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: #FFFFFF;
+            line-height: 1.1;
+        }
+
+        .stat-num span {
+            color: var(--brand-crimson);
+        }
+
+        .stat-txt {
+            font-size: 13px;
+            color: #CBD5E1;
+            margin-top: 6px;
+        }
+
+        /* Section Layout */
+        .block-section {
+            padding: 84px 0;
+        }
+
+        .block-gray {
+            background: var(--bg-soft);
+            border-top: 1px solid var(--border-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .sec-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 44px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .sec-kicker {
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--brand-crimson);
+            margin-bottom: 10px;
+        }
+
+        .sec-title {
+            font-size: clamp(28px, 3.4vw, 42px);
+            font-weight: 800;
+        }
+
+        /* Interactive Service Split */
+        .service-split {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .service-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .srv-item-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 17px 22px;
+            border-radius: 15px;
+            border: 1px solid var(--border-subtle);
+            background: #FFFFFF;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-primary);
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.28s var(--ease-smooth);
+            box-shadow: var(--shadow-xs);
+        }
+
+        .srv-item-btn:hover {
+            border-color: var(--brand-crimson);
+            transform: translateX(4px);
+        }
+
+        .srv-item-btn.active {
+            background: var(--brand-crimson);
+            color: #FFFFFF;
+            border-color: var(--brand-crimson);
+            box-shadow: 0 10px 24px rgba(200, 30, 43, 0.22);
+            transform: translateX(4px);
+        }
+
+        .srv-detail-panel {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-xl);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+            transition: opacity 0.28s var(--ease-smooth), transform 0.28s var(--ease-smooth);
+        }
+
+        .srv-detail-panel.switching {
+            opacity: 0.35;
+            transform: translateY(6px);
+        }
+
+        .srv-panel-header {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 32px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .srv-panel-img {
+            border-radius: 18px;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            background: var(--bg-soft);
+            box-shadow: var(--shadow-xs);
+        }
+
+        .srv-panel-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .step-boxes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 24px;
+        }
+
+        .step-box {
+            background: var(--bg-soft);
+            padding: 22px;
+            border-radius: 16px;
+            border: 1px solid var(--border-subtle);
+            transition: transform 0.28s var(--ease-smooth), background 0.28s var(--ease-smooth);
+        }
+
+        .step-box:hover {
+            transform: translateY(-3px);
+            background: #FFFFFF;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .step-badge {
+            display: inline-block;
+            background: var(--brand-crimson-soft);
+            color: var(--brand-crimson);
+            font-size: 12px;
+            font-weight: 800;
+            padding: 5px 11px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        /* Before / After */
+        .ba-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .ba-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-xl);
+            padding: 26px;
+            box-shadow: var(--shadow-xs);
+            transition: transform 0.32s var(--ease-smooth), box-shadow 0.32s var(--ease-smooth);
+        }
+
+        .ba-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .ba-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .ba-frame {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+        }
+
+        .ba-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s var(--ease-smooth);
+        }
+
+        .ba-card:hover .ba-frame img {
+            transform: scale(1.04);
+        }
+
+        .ba-tag {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(15, 23, 42, 0.82);
+            backdrop-filter: blur(6px);
+            color: #FFFFFF;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 5px 11px;
+            border-radius: 8px;
+        }
+
+        .ba-tag.after {
+            background: var(--brand-crimson);
+        }
+
+        /* Doctors Cards */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .doc-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xs);
+            transition: transform 0.35s var(--ease-smooth), box-shadow 0.35s var(--ease-smooth);
+        }
+
+        .doc-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .doc-img-wrap {
+            aspect-ratio: 4 / 4.2;
+            background: #E2E8F0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .doc-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+            transition: transform 0.65s var(--ease-smooth);
+        }
+
+        .doc-card:hover .doc-img-wrap img {
+            transform: scale(1.04);
+        }
+
+        .doc-spec-pill {
+            position: absolute;
+            bottom: 14px;
+            left: 14px;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(8px);
+            color: var(--text-primary);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 7px 14px;
+            border-radius: 999px;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .doc-body {
+            padding: 26px;
+        }
+
+        .doc-body h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .doc-body p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        /* Blog Grid */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .post-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-xs);
+            transition: all 0.32s var(--ease-smooth);
+        }
+
+        .post-card:hover {
+            border-color: var(--brand-crimson);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .post-cover {
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+        }
+
+        .post-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s var(--ease-smooth);
+        }
+
+        .post-card:hover .post-cover img {
+            transform: scale(1.05);
+        }
+
+        .post-content {
+            padding: 26px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .post-cat {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--brand-crimson);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 9px;
+        }
+
+        .post-content h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .post-content p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .post-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-muted);
+            padding-top: 14px;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        /* Single Article Page */
+        .reader-box {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-xl);
+            padding: 48px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .reader-box h2 {
+            font-size: 26px;
+            margin: 28px 0 12px;
+        }
+
+        .reader-box p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .checklist-card {
+            background: var(--brand-crimson-soft);
+            border: 1px solid rgba(200, 30, 43, 0.18);
+            border-radius: 16px;
+            padding: 26px;
+            margin: 24px 0;
+        }
+
+        .checklist-card ul {
+            padding-left: 20px;
+            margin-top: 12px;
+        }
+
+        .checklist-card li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(11, 18, 32, 0.6);
+            backdrop-filter: blur(6px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 300;
+            padding: 20px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s var(--ease-smooth);
+        }
+
+        .modal-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-window {
+            background: #FFFFFF;
+            border-radius: 24px;
+            max-width: 460px;
+            width: 100%;
+            padding: 36px;
+            position: relative;
+            box-shadow: var(--shadow-lg);
+            transform: translateY(16px) scale(0.98);
+            transition: transform 0.35s var(--ease-smooth);
+        }
+
+        .modal-overlay.open .modal-window {
+            transform: translateY(0) scale(1);
+        }
+
+        .close-x {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-soft);
+            font-size: 18px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .close-x:hover {
+            background: #E2E8F0;
+        }
+
+        .field {
+            margin-bottom: 16px;
+        }
+
+        .field label {
+            display: block;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 13px 15px;
+            border-radius: 12px;
+            border: 1px solid var(--border-strong);
+            font-family: inherit;
+            font-size: 14px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .field input:focus {
+            outline: none;
+            border-color: var(--brand-crimson);
+            box-shadow: 0 0 0 3px var(--brand-crimson-soft);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            background: var(--slate-dark);
+            color: #FFFFFF;
+            padding: 16px 22px;
+            border-radius: 14px;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 400;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.4s var(--ease-smooth);
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--slate-dark);
+            color: #E2E8F0;
+            padding: 72px 0 36px;
+        }
+
+        .footer-cols {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 44px;
+            padding-bottom: 44px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-h {
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #FFFFFF;
+            margin-bottom: 18px;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            font-size: 14px;
+            color: #94A3B8;
+        }
+
+        .footer-links a:hover {
+            color: #FFFFFF;
+        }
+
+        @media (max-width: 1024px) {
+            .bento-grid, .service-split, .srv-panel-header, .ba-grid, .footer-cols {
+                grid-template-columns: 1fr;
+            }
+            .team-grid, .articles-grid, .step-boxes {
+                grid-template-columns: 1fr;
+            }
+            .nav-menu {
+                display: none;
+            }
+            .bento-main {
+                padding: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-meta">
+                <span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C81E2B" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span data-i18n="top_address">Bakı, Əsəd Əhmədov küç. 3/8</span>
+                </span>
+                <span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C81E2B" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span data-i18n="top_hours">B.e – Şənbə: 09:00 – 20:00</span>
+                </span>
+            </div>
+            <div>
+                <a href="https://wa.me/994703595704" target="_blank" style="color:#F8FAFC;font-weight:600;">
+                    WhatsApp: +994 (70) 359 57 04
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container header-inner">
+            <div class="logo-box" onclick="goPage('home')">
+                <div class="logo-icon">
+                    <svg width="25" height="25" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 3C9.4 3 7.5 4.3 6.6 6.2C5.7 8.1 6 10.8 7 13.7C7.8 16.2 8.4 20 9.9 20C11.1 20 11.4 16.6 12 16.6C12.6 16.6 12.9 20 14.1 20C15.6 20 16.2 16.2 17 13.7C18 10.8 18.3 8.1 17.4 6.2C16.5 4.3 14.6 3 12 3Z" fill="#C81E2B"/>
+                        <path d="M4.5 10.5C8 13.5 16 13.5 19.5 9.5" stroke="#0B1220" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="logo-words">
+                    <div class="logo-title"><span>STOMA</span> DENT</div>
+                    <div class="logo-caption" data-i18n="logo_sub">Diş Klinikası</div>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-tab active" data-tab="home" onclick="goPage('home')" data-i18n="nav_home">Əsas</button>
+                <button class="nav-tab" data-tab="services" onclick="goPage('services')" data-i18n="nav_services">Xidmətlər & İzah</button>
+                <button class="nav-tab" data-tab="doctors" onclick="goPage('doctors')" data-i18n="nav_doctors">Həkimlər</button>
+                <button class="nav-tab" data-tab="cases" onclick="goPage('cases')" data-i18n="nav_cases">Əvvəl / Sonra</button>
+                <button class="nav-tab" data-tab="blog" onclick="goPage('blog')" data-i18n="nav_blog">Bloq</button>
+            </nav>
+
+            <div class="header-right">
+                <div class="lang-switcher" role="group" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="az" onclick="setLanguage('az')">AZ</button>
+                    <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+                    <button class="lang-btn" data-lang="ru" onclick="setLanguage('ru')">RU</button>
+                </div>
+
+                <button class="btn-red" onclick="openBooking()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    <span data-i18n="btn_book">Qəbula Yazıl</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Highlights Bar -->
+    <div class="highlights-strip">
+        <div class="container">
+            <div class="highlights-row">
+                <div class="highlight-item" onclick="goPage('services'); selectService('estetika')">
+                    <div class="highlight-ring">
+                        <div class="highlight-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                    </div>
+                    <span class="highlight-label" data-i18n="hl_esthetics">Estetika</span>
+                </div>
+
+                <div class="highlight-item" onclick="goPage('cases')">
+                    <div class="highlight-ring">
+                        <div class="highlight-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                        </div>
+                    </div>
+                    <span class="highlight-label" data-i18n="hl_ba">Əvvəl / Sonra</span>
+                </div>
+
+                <div class="highlight-item" onclick="goPage('services'); selectService('implant')">
+                    <div class="highlight-ring">
+                        <div class="highlight-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M8 6h8M8 10h8M9 14h6M10 18h4"/></svg>
+                        </div>
+                    </div>
+                    <span class="highlight-label" data-i18n="hl_implant">İmplant</span>
+                </div>
+
+                <div class="highlight-item" onclick="goPage('services'); selectService('protez')">
+                    <div class="highlight-ring">
+                        <div class="highlight-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12c0-4 3.5-7 8-7s8 3 8 7-3.5 7-8 7-8-3-8-7z"/><path d="M8 12h8"/></svg>
+                        </div>
+                    </div>
+                    <span class="highlight-label" data-i18n="hl_prosthetics">Protez</span>
+                </div>
+
+                <div class="highlight-item" onclick="goPage('services'); selectService('ortodontiya')">
+                    <div class="highlight-ring">
+                        <div class="highlight-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="4"/><line x1="8" y1="8" x2="8" y2="16"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="16" y1="8" x2="16" y2="16"/></svg>
+                        </div>
+                    </div>
+                    <span class="highlight-label" data-i18n="hl_ortho">Ortodontiya</span>
+                </div>
+
+                <div class="highlight-item" onclick="goPage('services'); selectService('zirkon')">
+                    <div class="highlight-ring">
+                        <div class="highlight-circle">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12l4 6-10 13L2 9z"/></svg>
+                        </div>
+                    </div>
+                    <span class="highlight-label" data-i18n="hl_zircon">Zirkon</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW 1: HOME -->
+    <main id="view-home" class="view-section active">
+        <section class="hero-bento">
+            <div class="container">
+                <div class="bento-grid">
+                    <div class="bento-main">
+                        <div>
+                            <div class="clinic-pill">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                                <span data-i18n="hero_pill">Estetik Stomatologiya & Fərdi Müalicə Planı</span>
+                            </div>
+                            <h1 data-i18n="hero_title">Sağlam dişlər və <em>dəqiq</em> bərpa texnologiyaları</h1>
+                            <p data-i18n="hero_desc">STOMA DENT klinikasında zirkon qapaqlar, dental implantasiya, breket sistemləri və ağrısız terapevtik müalicə vahid rəqəmsal protokol üzrə icra olunur.</p>
+                            <div class="hero-buttons">
+                                <button class="btn-red" onclick="openBooking()">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                    <span data-i18n="hero_cta1">Müayinəyə Yazıl</span>
+                                </button>
+                                <button class="btn-ghost" onclick="goPage('services')" data-i18n="hero_cta2">Xidmətlər necə edilir?</button>
+                            </div>
+                        </div>
+                        <div class="address-strip">
+                            <span style="display:inline-flex;align-items:center;gap:8px;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C81E2B" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span data-i18n="hero_addr">Bakı, Əsəd Əhmədov küç. 3/8</span>
+                            </span>
+                            <a href="https://wa.me/994703595704" target="_blank" style="color:var(--brand-crimson);font-weight:700;">WhatsApp: 070 359 57 04 →</a>
+                        </div>
+                    </div>
+
+                    <div class="bento-side">
+                        <div class="side-photo-card">
+                            <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=900&q=80" alt="STOMA DENT Kabinet">
+                            <div class="side-photo-badge">
+                                <div>
+                                    <div style="font-weight:800;font-size:14px;" data-i18n="badge_title">Fərdi Müalicə Planı</div>
+                                    <div style="font-size:12px;color:var(--text-secondary);" data-i18n="badge_sub">İlk müayinədə dəqiq 3D diaqnostika</div>
+                                </div>
+                                <span style="background:var(--brand-crimson-soft);color:var(--brand-crimson);font-weight:800;font-size:12px;padding:6px 12px;border-radius:10px;" data-i18n="badge_city">Bakı</span>
+                            </div>
+                        </div>
+
+                        <div class="side-stat-card">
+                            <div>
+                                <div class="stat-num">6<span>+</span></div>
+                                <div class="stat-txt" data-i18n="stat_1">Əsas stomatoloji istiqamət</div>
+                            </div>
+                            <div>
+                                <div class="stat-num">100<span>%</span></div>
+                                <div class="stat-txt" data-i18n="stat_2">Sterilizasiya və protokol nəzarəti</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Services & Guide Section -->
+        <section class="block-section block-gray reveal">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <div class="sec-kicker" data-i18n="srv_kicker">Xidmətlər & Proses</div>
+                        <h2 class="sec-title" data-i18n="srv_title">Hər prosedur necə həyata keçirilir?</h2>
+                    </div>
+                    <button class="btn-ghost" onclick="goPage('blog')" data-i18n="srv_all_blog">Bütün bloq yazıları →</button>
+                </div>
+
+                <div class="service-split">
+                    <div class="service-menu">
+                        <button class="srv-item-btn active" data-srv="implant" onclick="selectService('implant')">
+                            <span data-i18n="menu_implant">İmplantologiya</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="zirkon" onclick="selectService('zirkon')">
+                            <span data-i18n="menu_zirkon">Zirkon Qapaqlar</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="ortodontiya" onclick="selectService('ortodontiya')">
+                            <span data-i18n="menu_ortho">Breket & Ortodontiya</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="protez" onclick="selectService('protez')">
+                            <span data-i18n="menu_protez">Müasir Protezləmə</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="estetika" onclick="selectService('estetika')">
+                            <span data-i18n="menu_estetika">Estetik Restavrasiya</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+
+                    <div class="srv-detail-panel" id="service-panel-home">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Section -->
+        <section class="block-section reveal">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <div class="sec-kicker" data-i18n="doc_kicker">Peşəkar Yanaşma</div>
+                        <h2 class="sec-title" data-i18n="doc_title">STOMA DENT Həkim Heyəti</h2>
+                    </div>
+                    <button class="btn-ghost" onclick="goPage('doctors')" data-i18n="doc_all">Bütün həkimlər →</button>
+                </div>
+
+                <div class="team-grid" id="doctors-grid-home">
+                    <!-- Populated by JS for clean i18n -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Preview -->
+        <section class="block-section block-gray reveal">
+            <div class="container">
+                <div class="sec-head">
+                    <div>
+                        <div class="sec-kicker" data-i18n="blog_kicker">Klinik Bloq</div>
+                        <h2 class="sec-title" data-i18n="blog_title">Pasiyentlər üçün faydalı izahlar</h2>
+                    </div>
+                    <button class="btn-ghost" onclick="goPage('blog')" data-i18n="blog_all">Bütün məqalələr →</button>
+                </div>
+
+                <div class="articles-grid" id="blog-grid-home">
+                    <!-- Populated by JS for clean i18n -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 2: SERVICES FULL PAGE -->
+    <main id="view-services" class="view-section">
+        <section class="block-section">
+            <div class="container">
+                <div class="sec-kicker" data-i18n="srv_kicker">Xidmətlər və Protokollar</div>
+                <h1 class="sec-title" style="margin-bottom: 14px;" data-i18n="srv_page_title">STOMA DENT Klinik Xidmətləri</h1>
+                <p style="color: var(--text-secondary); max-width: 620px; margin-bottom: 36px;" data-i18n="srv_page_sub">Sol menyudan istənilən xidməti seçərək prosedurun mərhələlərini və necə icra olunduğunu ətraflı oxuyun.</p>
+
+                <div class="service-split">
+                    <div class="service-menu">
+                        <button class="srv-item-btn active" data-srv="implant" onclick="selectService('implant')">
+                            <span data-i18n="menu_implant">İmplantologiya</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="zirkon" onclick="selectService('zirkon')">
+                            <span data-i18n="menu_zirkon">Zirkon Qapaqlar</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="ortodontiya" onclick="selectService('ortodontiya')">
+                            <span data-i18n="menu_ortho">Breket & Ortodontiya</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="protez" onclick="selectService('protez')">
+                            <span data-i18n="menu_protez">Müasir Protezləmə</span>
+                            <span>→</span>
+                        </button>
+                        <button class="srv-item-btn" data-srv="estetika" onclick="selectService('estetika')">
+                            <span data-i18n="menu_estetika">Estetik Restavrasiya</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+
+                    <div class="srv-detail-panel" id="service-panel-full"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 3: DOCTORS -->
+    <main id="view-doctors" class="view-section">
+        <section class="block-section">
+            <div class="container">
+                <div class="sec-kicker" data-i18n="doc_kicker">Mütəxəssislərimiz</div>
+                <h1 class="sec-title" style="margin-bottom: 14px;" data-i18n="doc_title">STOMA DENT Həkim Heyəti</h1>
+                <p style="color: var(--text-secondary); max-width: 580px; margin-bottom: 40px;" data-i18n="doc_page_sub">Əsəd Əhmədov 3/8 ünvanında yerləşən klinikamızda öz sahəsi üzrə ixtisaslaşmış həkimlər qəbul aparır.</p>
+
+                <div class="team-grid" id="doctors-grid-full"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 4: BEFORE / AFTER CASES -->
+    <main id="view-cases" class="view-section">
+        <section class="block-section">
+            <div class="container">
+                <div class="sec-kicker" data-i18n="ba_kicker">Klinik Nəticələr</div>
+                <h1 class="sec-title" style="margin-bottom: 14px;" data-i18n="ba_title">Əvvəl və Sonra Nümunələri</h1>
+                <p style="color: var(--text-secondary); max-width: 580px; margin-bottom: 40px;" data-i18n="ba_sub">Klinikamızda tamamlanmış estetik bərpa, zirkon və ortodontik müalicə işlərindən nümunələr.</p>
+
+                <div class="ba-grid" id="ba-grid-container"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 5: BLOG LIST -->
+    <main id="view-blog" class="view-section">
+        <section class="block-section">
+            <div class="container">
+                <div class="sec-kicker" data-i18n="blog_kicker">Klinik Bloq & Təlimatlar</div>
+                <h1 class="sec-title" style="margin-bottom: 14px;" data-i18n="blog_page_title">Diş müalicəsi haqqında ətraflı məqalələr</h1>
+                <p style="color: var(--text-secondary); max-width: 600px; margin-bottom: 40px;" data-i18n="blog_page_sub">Hər bir xidmətin necə aparıldığını, göstərişlərini və sonrakı qulluq qaydalarını oxuyun.</p>
+
+                <div class="articles-grid" id="blog-grid-full"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 6: SINGLE BLOG POST -->
+    <main id="view-post" class="view-section">
+        <section class="block-section">
+            <div class="container">
+                <div style="max-width: 860px; margin: 0 auto 20px;">
+                    <button class="btn-ghost" onclick="goPage('blog')" data-i18n="btn_back_blog">← Bloq səhifəsinə qayıt</button>
+                </div>
+                <div class="reader-box" id="post-reader-body"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="booking-overlay" onclick="if(event.target===this) closeBooking()">
+        <div class="modal-window">
+            <button class="close-x" onclick="closeBooking()">×</button>
+            <div class="sec-kicker" data-i18n="modal_kicker">STOMA DENT • BAKI</div>
+            <h3 style="font-size: 26px; margin-bottom: 8px;" data-i18n="modal_title">Onlayn Qəbula Yazılış</h3>
+            <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 22px;" data-i18n="modal_addr">Ünvan: Əsəd Əhmədov küç. 3/8, Bakı</p>
+            <form onsubmit="handleBooking(event)">
+                <div class="field">
+                    <label data-i18n="form_name">Ad və Soyad</label>
+                    <input type="text" id="input-name" required>
+                </div>
+                <div class="field">
+                    <label data-i18n="form_phone">Telefon nömrəsi</label>
+                    <input type="tel" placeholder="+994 (70) ___ __ __" required>
+                </div>
+                <div class="field">
+                    <label data-i18n="form_topic">Xidmət və ya Həkim</label>
+                    <input type="text" id="booking-topic">
+                </div>
+                <button type="submit" class="btn-red" style="width:100%;justify-content:center;margin-top:8px;" data-i18n="form_submit">Müraciəti Göndər</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <span id="toast-text"></span>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-cols">
+                <div>
+                    <div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:800;color:#FFFFFF;margin-bottom:12px;">
+                        <span style="color:var(--brand-crimson);">STOMA</span> DENT
+                    </div>
+                    <p style="font-size:14px;color:#94A3B8;max-width:340px;" data-i18n="footer_about">Estetik stomatologiya, zirkon, implantologiya, protez və breket müalicəsi. Fərdi müalicə planı ilə sağlam gülüşlər.</p>
+                </div>
+                <div>
+                    <div class="footer-h" data-i18n="footer_nav">Naviqasiya</div>
+                    <ul class="footer-links">
+                        <li><a href="javascript:void(0)" onclick="goPage('home')" data-i18n="nav_home">Əsas</a></li>
+                        <li><a href="javascript:void(0)" onclick="goPage('services')" data-i18n="nav_services">Xidmətlər & İzah</a></li>
+                        <li><a href="javascript:void(0)" onclick="goPage('doctors')" data-i18n="nav_doctors">Həkimlər</a></li>
+                        <li><a href="javascript:void(0)" onclick="goPage('blog')" data-i18n="nav_blog">Bloq</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-h" data-i18n="footer_contact">Əlaqə & Ünvan</div>
+                    <ul class="footer-links">
+                        <li data-i18n="hero_addr">Bakı, Əsəd Əhmədov küç. 3/8</li>
+                        <li>WhatsApp: +994 70 359 57 04</li>
+                        <li>Instagram: @stomadentclinic</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="padding-top:26px;font-size:13px;color:#64748B;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+                <span data-i18n="footer_copy">© 2026 STOMA DENT Diş Klinikası. Bütün hüquqlar qorunur.</span>
+                <span>AZ / EN / RU</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'az';
+        let currentService = 'implant';
+        let currentPostKey = 'zirkon-guide';
+
+        const i18n = {
+            az: {
+                top_address: 'Bakı, Əsəd Əhmədov küç. 3/8',
+                top_hours: 'B.e – Şənbə: 09:00 – 20:00',
+                logo_sub: 'Diş Klinikası',
+                nav_home: 'Əsas',
+                nav_services: 'Xidmətlər & İzah',
+                nav_doctors: 'Həkimlər',
+                nav_cases: 'Əvvəl / Sonra',
+                nav_blog: 'Bloq',
+                btn_book: 'Qəbula Yazıl',
+                hl_esthetics: 'Estetika',
+                hl_ba: 'Əvvəl / Sonra',
+                hl_implant: 'İmplant',
+                hl_prosthetics: 'Protez',
+                hl_ortho: 'Ortodontiya',
+                hl_zircon: 'Zirkon',
+                hero_pill: 'Estetik Stomatologiya & Fərdi Müalicə Planı',
+                hero_title: 'Sağlam dişlər və <em>dəqiq</em> bərpa texnologiyaları',
+                hero_desc: 'STOMA DENT klinikasında zirkon qapaqlar, dental implantasiya, breket sistemləri və ağrısız terapevtik müalicə vahid rəqəmsal protokol üzrə icra olunur.',
+                hero_cta1: 'Müayinəyə Yazıl',
+                hero_cta2: 'Xidmətlər necə edilir?',
+                hero_addr: 'Bakı, Əsəd Əhmədov küç. 3/8',
+                badge_title: 'Fərdi Müalicə Planı',
+                badge_sub: 'İlk müayinədə dəqiq 3D diaqnostika',
+                badge_city: 'Bakı',
+                stat_1: 'Əsas stomatoloji istiqamət',
+                stat_2: 'Sterilizasiya və protokol nəzarəti',
+                srv_kicker: 'Xidmətlər & Proses',
+                srv_title: 'Hər prosedur necə həyata keçirilir?',
+                srv_all_blog: 'Bütün bloq yazıları →',
+                srv_page_title: 'STOMA DENT Klinik Xidmətləri',
+                srv_page_sub: 'Sol menyudan istənilən xidməti seçərək prosedurun mərhələlərini və necə icra olunduğunu ətraflı oxuyun.',
+                menu_implant: 'İmplantologiya',
+                menu_zirkon: 'Zirkon Qapaqlar',
+                menu_ortho: 'Breket & Ortodontiya',
+                menu_protez: 'Müasir Protezləmə',
+                menu_estetika: 'Estetik Restavrasiya',
+                btn_read_full: 'Bloqda tam oxu →',
+                doc_kicker: 'Peşəkar Yanaşma',
+                doc_title: 'STOMA DENT Həkim Heyəti',
+                doc_all: 'Bütün həkimlər →',
+                doc_page_sub: 'Əsəd Əhmədov 3/8 ünvanında yerləşən klinikamızda öz sahəsi üzrə ixtisaslaşmış həkimlər qəbul aparır.',
+                doc_btn: 'Həkimə Yazıl',
+                ba_kicker: 'Klinik Nəticələr',
+                ba_title: 'Əvvəl və Sonra Nümunələri',
+                ba_sub: 'Klinikamızda tamamlanmış estetik bərpa, zirkon və ortodontik müalicə işlərindən nümunələr.',
+                tag_before: 'Əvvəl',
+                tag_after: 'Sonra',
+                blog_kicker: 'Klinik Bloq',
+                blog_title: 'Pasiyentlər üçün faydalı izahlar',
+                blog_all: 'Bütün məqalələr →',
+                blog_page_title: 'Diş müalicəsi haqqında ətraflı məqalələr',
+                blog_page_sub: 'Hər bir xidmətin necə aparıldığını, göstərişlərini və sonrakı qulluq qaydalarını oxuyun.',
+                read_more: 'Oxu →',
+                btn_back_blog: '← Bloq səhifəsinə qayıt',
+                post_cta_q: 'Suallarınız var? Müayinəyə yazılın:',
+                post_cta_btn: 'Onlayn Qəbul',
+                modal_kicker: 'STOMA DENT • BAKI',
+                modal_title: 'Onlayn Qəbula Yazılış',
+                modal_addr: 'Ünvan: Əsəd Əhmədov küç. 3/8, Bakı',
+                form_name: 'Ad və Soyad',
+                form_name_ph: 'Məs: Elvin Həsənov',
+                form_phone: 'Telefon nömrəsi',
+                form_topic: 'Xidmət və ya Həkim',
+                form_topic_ph: 'İlkin müayinə',
+                form_submit: 'Müraciəti Göndər',
+                toast_ok: 'Müraciətiniz qəbul olundu! Administrator tezliklə əlaqə saxlayacaq.',
+                footer_about: 'Estetik stomatologiya, zirkon, implantologiya, protez və breket müalicəsi. Fərdi müalicə planı ilə sağlam gülüşlər.',
+                footer_nav: 'Naviqasiya',
+                footer_contact: 'Əlaqə & Ünvan',
+                footer_copy: '© 2026 STOMA DENT Diş Klinikası. Bütün hüquqlar qorunur.'
+            },
+            en: {
+                top_address: 'Baku, Asad Ahmadov St. 3/8',
+                top_hours: 'Mon – Sat: 09:00 – 20:00',
+                logo_sub: 'Dental Clinic',
+                nav_home: 'Home',
+                nav_services: 'Services & Guide',
+                nav_doctors: 'Doctors',
+                nav_cases: 'Before / After',
+                nav_blog: 'Blog',
+                btn_book: 'Book Visit',
+                hl_esthetics: 'Esthetics',
+                hl_ba: 'Before / After',
+                hl_implant: 'Implants',
+                hl_prosthetics: 'Prosthetics',
+                hl_ortho: 'Orthodontics',
+                hl_zircon: 'Zirconia',
+                hero_pill: 'Aesthetic Dentistry & Personalized Treatment Plan',
+                hero_title: 'Healthy teeth and <em>precision</em> restorative care',
+                hero_desc: 'At STOMA DENT Clinic, zirconia crowns, dental implants, orthodontic braces, and painless therapeutic care follow a unified digital protocol.',
+                hero_cta1: 'Book Consultation',
+                hero_cta2: 'How treatments work',
+                hero_addr: 'Baku, Asad Ahmadov St. 3/8',
+                badge_title: 'Personalized Care Plan',
+                badge_sub: 'Accurate 3D diagnostics on your first visit',
+                badge_city: 'Baku',
+                stat_1: 'Core dental specialties',
+                stat_2: 'Sterilization & protocol control',
+                srv_kicker: 'Services & Process',
+                srv_title: 'How is each procedure performed?',
+                srv_all_blog: 'All clinical articles →',
+                srv_page_title: 'STOMA DENT Clinical Services',
+                srv_page_sub: 'Select any treatment on the left to read a step-by-step clinical breakdown of how the procedure works.',
+                menu_implant: 'Implantology',
+                menu_zirkon: 'Zirconia Crowns',
+                menu_ortho: 'Braces & Orthodontics',
+                menu_protez: 'Modern Prosthetics',
+                menu_estetika: 'Aesthetic Restoration',
+                btn_read_full: 'Read full guide →',
+                doc_kicker: 'Clinical Excellence',
+                doc_title: 'STOMA DENT Medical Team',
+                doc_all: 'All doctors →',
+                doc_page_sub: 'Experienced specialists welcome you at our clinic located at Asad Ahmadov 3/8, Baku.',
+                doc_btn: 'Book with Doctor',
+                ba_kicker: 'Clinical Results',
+                ba_title: 'Before & After Cases',
+                ba_sub: 'Real smile restoration, zirconia crown, and orthodontic outcomes completed at our clinic.',
+                tag_before: 'Before',
+                tag_after: 'After',
+                blog_kicker: 'Clinical Blog',
+                blog_title: 'Patient guides & treatment insights',
+                blog_all: 'All articles →',
+                blog_page_title: 'In-depth guides on dental procedures',
+                blog_page_sub: 'Learn how each procedure is performed, clinical indications, and aftercare instructions.',
+                read_more: 'Read →',
+                btn_back_blog: '← Back to Blog',
+                post_cta_q: 'Have questions? Schedule an exam:',
+                post_cta_btn: 'Book Online',
+                modal_kicker: 'STOMA DENT • BAKU',
+                modal_title: 'Online Appointment',
+                modal_addr: 'Address: Asad Ahmadov St. 3/8, Baku',
+                form_name: 'Full Name',
+                form_name_ph: 'e.g. Leyla Mammadova',
+                form_phone: 'Phone Number',
+                form_topic: 'Service or Doctor',
+                form_topic_ph: 'Initial check-up',
+                form_submit: 'Confirm Request',
+                toast_ok: 'Request received! Our coordinator will contact you shortly.',
+                footer_about: 'Aesthetic dentistry, zirconia crowns, implantology, prosthetics, and orthodontics with individualized treatment plans.',
+                footer_nav: 'Navigation',
+                footer_contact: 'Contact & Location',
+                footer_copy: '© 2026 STOMA DENT Dental Clinic. All rights reserved.'
+            },
+            ru: {
+                top_address: 'Баку, ул. Асада Ахмедова, 3/8',
+                top_hours: 'Пн – Сб: 09:00 – 20:00',
+                logo_sub: 'Стоматология',
+                nav_home: 'Главная',
+                nav_services: 'Услуги и этапы',
+                nav_doctors: 'Врачи',
+                nav_cases: 'До / После',
+                nav_blog: 'Блог',
+                btn_book: 'Записаться',
+                hl_esthetics: 'Эстетика',
+                hl_ba: 'До / После',
+                hl_implant: 'Импланты',
+                hl_prosthetics: 'Протезы',
+                hl_ortho: 'Ортодонтия',
+                hl_zircon: 'Циркон',
+                hero_pill: 'Эстетическая стоматология и личный план лечения',
+                hero_title: 'Здоровые зубы и <em>точная</em> цифровая реставрация',
+                hero_desc: 'В клинике STOMA DENT установка циркониевых коронок, имплантация, брекет-системы и безболезненное лечение проводятся по единому клиническому протоколу.',
+                hero_cta1: 'Записаться на осмотр',
+                hero_cta2: 'Как проходят процедуры?',
+                hero_addr: 'Баку, ул. Асада Ахмедова, 3/8',
+                badge_title: 'Личный план лечения',
+                badge_sub: 'Точная 3D-диагностика на первом приёме',
+                badge_city: 'Баку',
+                stat_1: 'Ключевых направлений клиники',
+                stat_2: 'Контроль стерильности и протоколов',
+                srv_kicker: 'Услуги и процесс',
+                srv_title: 'Как проводится каждая процедура?',
+                srv_all_blog: 'Все статьи блога →',
+                srv_page_title: 'Клинические услуги STOMA DENT',
+                srv_page_sub: 'Выберите направление слева, чтобы изучить пошаговый протокол проведения процедуры.',
+                menu_implant: 'Имплантология',
+                menu_zirkon: 'Циркониевые коронки',
+                menu_ortho: 'Брекеты и ортодонтия',
+                menu_protez: 'Современное протезирование',
+                menu_estetika: 'Эстетическая реставрация',
+                btn_read_full: 'Читать подробно →',
+                doc_kicker: 'Профессиональный подход',
+                doc_title: 'Команда врачей STOMA DENT',
+                doc_all: 'Все врачи →',
+                doc_page_sub: 'Профильные специалисты ведут приём в нашей клинике по адресу ул. Асада Ахмедова, 3/8.',
+                doc_btn: 'Записаться к врачу',
+                ba_kicker: 'Клинические кейсы',
+                ba_title: 'Результаты До и После',
+                ba_sub: 'Примеры завершённых работ по эстетической реставрации, цирконию и ортодонтии.',
+                tag_before: 'До',
+                tag_after: 'После',
+                blog_kicker: 'Блог клиники',
+                blog_title: 'Полезные разборы для пациентов',
+                blog_all: 'Все статьи →',
+                blog_page_title: 'Подробные статьи о лечении зубов',
+                blog_page_sub: 'Узнайте, как проходит каждая процедура, каковы показания и правила ухода после лечения.',
+                read_more: 'Читать →',
+                btn_back_blog: '← Вернуться в блог',
+                post_cta_q: 'Остались вопросы? Запишитесь на консультацию:',
+                post_cta_btn: 'Онлайн-запись',
+                modal_kicker: 'STOMA DENT • БАКУ',
+                modal_title: 'Онлайн-запись на приём',
+                modal_addr: 'Адрес: ул. Асада Ахмедова, 3/8, Баку',
+                form_name: 'Имя и фамилия',
+                form_name_ph: 'Например: Эльвин Гасанов',
+                form_phone: 'Номер телефона',
+                form_topic: 'Услуга или врач',
+                form_topic_ph: 'Первичный осмотр',
+                form_submit: 'Отправить заявку',
+                toast_ok: 'Заявка принята! Администратор скоро свяжется с вами.',
+                footer_about: 'Эстетическая стоматология, цирконий, имплантология, протезирование и ортодонтия с индивидуальным планом лечения.',
+                footer_nav: 'Навигация',
+                footer_contact: 'Контакты и адрес',
+                footer_copy: '© 2026 Стоматологическая клиника STOMA DENT. Все права защищены.'
+            }
+        };
+
+        const doctorsData = [
+            {
+                name: 'Dr. Tural Əliyev',
+                img: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80',
+                spec: { az: 'İmplantoloq • Cərrah', en: 'Implantologist • Surgeon', ru: 'Имплантолог • Хирург' },
+                bio: {
+                    az: '11 il təcrübə. Dental implantasiya, sümük plastikası və mürəkkəb cərrahi müdaxilələr üzrə mütəxəssis.',
+                    en: '11 years of experience. Specialist in dental implantology, bone grafting, and total rehabilitation.',
+                    ru: 'Стаж 11 лет. Специалист по дентальной имплантации, костной пластике и полной реабилитации.'
+                }
+            },
+            {
+                name: 'Dr. Ləman Quliyeva',
+                img: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=80',
+                spec: { az: 'Estetik Stomatoloq', en: 'Aesthetic Dentist', ru: 'Эстетический стоматолог' },
+                bio: {
+                    az: '8 il təcrübə. Zirkon qapaqlar, keramik vinirlər və gülüşün estetik bərpası üzrə mütəxəssis.',
+                    en: '8 years of experience. Expert in zirconia crowns, ceramic veneers, and minimally invasive smile design.',
+                    ru: 'Стаж 8 лет. Эксперт по циркониевым коронкам, керамическим винирам и эстетике улыбки.'
+                }
+            },
+            {
+                name: 'Dr. Orxan Məmmədov',
+                img: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80',
+                spec: { az: 'Ortodont • Ortoped', en: 'Orthodontist • Prosthodontist', ru: 'Ортодонт • Ортопед' },
+                bio: {
+                    az: '9 il təcrübə. Breket sistemləri, dişləm korreksiyası və funksional protezləmə.',
+                    en: '9 years of experience. Metal and ceramic braces, bite alignment, and functional prosthetics.',
+                    ru: 'Стаж 9 лет. Металлические и керамические брекеты, коррекция прикуса и протезирование.'
+                }
+            }
+        ];
+
+        const casesData = [
+            {
+                beforeImg: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80',
+                afterImg: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80',
+                title: {
+                    az: 'Zirkon Qapaqlar ilə Total Estetik Bərpa',
+                    en: 'Full Smile Restoration with Zirconia Crowns',
+                    ru: 'Тотальная эстетическая реставрация цирконием'
+                },
+                meta: {
+                    az: 'Həkim: Dr. Ləman Quliyeva • Müddət: 7 gün • 20 ədəd zirkon konstruksiya',
+                    en: 'Doctor: Dr. Laman Guliyeva • Duration: 7 days • 20 zirconia units',
+                    ru: 'Врач: Др. Ляман Гулиева • Срок: 7 дней • 20 циркониевых единиц'
+                }
+            },
+            {
+                beforeImg: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80',
+                afterImg: 'https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80',
+                title: {
+                    az: 'Breket Sistemi ilə Diş Sırasının Korreksiyası',
+                    en: 'Dental Arch Alignment with Self-Ligating Braces',
+                    ru: 'Коррекция зубного ряда брекет-системой'
+                },
+                meta: {
+                    az: 'Həkim: Dr. Orxan Məmmədov • Müddət: 11 ay • Özübağlanan breket sistemi',
+                    en: 'Doctor: Dr. Orkhan Mammadov • Duration: 11 months • Self-ligating system',
+                    ru: 'Врач: Др. Орхан Мамедов • Срок: 11 месяцев • Самолигирующая система'
+                }
+            }
+        ];
+
+        const serviceDetails = {
+            implant: {
+                img: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80',
+                postKey: 'implant-guide',
+                az: {
+                    kicker: 'Cərrahiyyə • İmplantologiya',
+                    title: 'Dental İmplantasiya necə icra olunur?',
+                    desc: 'Çəkilmiş dişlərin yerinə sümük toxumasına biouyğun titan implantların yerləşdirilməsi ilə həm çeynəmə funksiyası, həm də təbii görünüş tam bərpa olunur.',
+                    steps: [
+                        { num: 'Addım 01', title: 'Diaqnostika', text: '3D rentgen müayinəsi ilə çənə sümüyünün həcmi dəqiq ölçülür.' },
+                        { num: 'Addım 02', title: 'İmplantasiya', text: 'Yerli keyitmə altında 20 dəqiqəyə ağrısız şəkildə yerləşdirilir.' },
+                        { num: 'Addım 03', title: 'Zirkon Tac', text: 'Sağalma tamamlandıqdan sonra fərdi zirkon diş bərkidilir.' }
+                    ]
+                },
+                en: {
+                    kicker: 'Surgery • Implantology',
+                    title: 'How is Dental Implantation performed?',
+                    desc: 'Biocompatible titanium implants replace missing roots without grinding adjacent healthy teeth, restoring natural chewing strength and aesthetics.',
+                    steps: [
+                        { num: 'Step 01', title: '3D Diagnostics', text: 'Bone volume and nerve pathways are measured with millimetric precision.' },
+                        { num: 'Step 02', title: 'Placement', text: 'Placed painlessly under local anesthesia in just 15–20 minutes.' },
+                        { num: 'Step 03', title: 'Zirconia Crown', text: 'After osseointegration, a custom zirconia crown is fixed permanently.' }
+                    ]
+                },
+                ru: {
+                    kicker: 'Хирургия • Имплантология',
+                    title: 'Как проводится дентальная имплантация?',
+                    desc: 'Установка биосовместимых титановых имплантов позволяет восстановить утраченные зубы без обточки соседних здоровых зубов.',
+                    steps: [
+                        { num: 'Шаг 01', title: '3D-диагностика', text: 'Точное измерение объёма костной ткани на компьютерном томографе.' },
+                        { num: 'Шаг 02', title: 'Имплантация', text: 'Безболезненная установка под местной анестезией за 15–20 минут.' },
+                        { num: 'Шаг 03', title: 'Циркониевая коронка', text: 'После приживления фиксируется индивидуальная коронка.' }
+                    ]
+                }
+            },
+            zirkon: {
+                img: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80',
+                postKey: 'zirkon-guide',
+                az: {
+                    kicker: 'Ortopediya • Zirkon',
+                    title: 'Zirkon Qapaqlar ilə Dişlərin Bərpası',
+                    desc: 'Zirkonyum dioksid yüksək möhkəmliyi və işıqkeçirmə qabiliyyəti sayəsində həm ön, həm də arxa dişlərdə təbii mina effekti yaradır.',
+                    steps: [
+                        { num: 'Addım 01', title: 'Hazırlıq & Ölçü', text: 'Dişlər minimal yonulur və dəqiq rəqəmsal ölçü götürülür.' },
+                        { num: 'Addım 02', title: 'CAD/CAM Model', text: 'Kompüter dəzgahında dişlərin fərdi anatomik forması yonulur.' },
+                        { num: 'Addım 03', title: 'Fiksasiya', text: 'Rəng və dişləm yoxlanıldıqdan sonra daimi sementlənir.' }
+                    ]
+                },
+                en: {
+                    kicker: 'Prosthodontics • Zirconia',
+                    title: 'Tooth Restoration with Zirconia Crowns',
+                    desc: 'Zirconium dioxide combines high flexural strength with natural light translucency, preventing dark gum lines and allergic reactions.',
+                    steps: [
+                        { num: 'Step 01', title: 'Prep & Scan', text: 'Minimal tooth preparation followed by accurate digital impression.' },
+                        { num: 'Step 02', title: 'CAD/CAM Milling', text: 'Custom anatomical shape milled on high-precision laboratory units.' },
+                        { num: 'Step 03', title: 'Bonding', text: 'Shade and bite verified before permanent cementation.' }
+                    ]
+                },
+                ru: {
+                    kicker: 'Ортопедия • Цирконий',
+                    title: 'Восстановление зубов циркониевыми коронками',
+                    desc: 'Диоксид циркония сочетает высокую прочность и естественную светопроницаемость эмали, не вызывая потемнения десны.',
+                    steps: [
+                        { num: 'Шаг 01', title: 'Подготовка и слепок', text: 'Минимальная обработка зуба и снятие точного цифрового слепка.' },
+                        { num: 'Шаг 02', title: 'CAD/CAM моделирование', text: 'Фрезеровка индивидуальной анатомической формы в лаборатории.' },
+                        { num: 'Шаг 03', title: 'Фиксация', text: 'Проверка оттенка, прикуса и постоянная фиксация коронки.' }
+                    ]
+                }
+            },
+            ortodontiya: {
+                img: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=80',
+                postKey: 'breket-guide',
+                az: {
+                    kicker: 'Ortodontiya • Breket',
+                    title: 'Breket Sistemləri ilə Diş Sırasının Düzəldilməsi',
+                    desc: 'Əyri dişlərin və dişləm anomaliyalarının yaş məhdudiyyəti olmadan müasir metal və keramik breket sistemləri ilə müalicəsi.',
+                    steps: [
+                        { num: 'Addım 01', title: 'Ortodontik Plan', text: 'Panoram rentgen və foto-protokol əsasında müalicə müddəti hesablanır.' },
+                        { num: 'Addım 02', title: 'Quraşdırılma', text: 'Hər bir dişin səthinə xüsusi breketlər sabitləşdirilir.' },
+                        { num: 'Addım 03', title: 'Aylıq Korreksiya', text: '4–5 həftədən bir qövslər yenilənərək dişlər ideal sıraya gətirilir.' }
+                    ]
+                },
+                en: {
+                    kicker: 'Orthodontics • Braces',
+                    title: 'Aligning Teeth with Modern Braces',
+                    desc: 'Correction of crowding and bite discrepancies at any age using low-friction metal or aesthetic ceramic bracket systems.',
+                    steps: [
+                        { num: 'Step 01', title: 'Ortho Plan', text: 'Panoramic X-ray and photo analysis determine treatment timeline.' },
+                        { num: 'Step 02', title: 'Bonding', text: 'Brackets are precisely positioned on each tooth surface.' },
+                        { num: 'Step 03', title: 'Adjustments', text: 'Archwires are updated every 4–5 weeks for steady alignment.' }
+                    ]
+                },
+                ru: {
+                    kicker: 'Ортодонтия • Брекеты',
+                    title: 'Выравнивание зубного ряда брекет-системами',
+                    desc: 'Исправление скученности зубов и нарушений прикуса в любом возрасте с помощью металлических и керамических систем.',
+                    steps: [
+                        { num: 'Шаг 01', title: 'План лечения', text: 'Расчёт сроков по панорамному снимку и фотопротоколу.' },
+                        { num: 'Шаг 02', title: 'Установка', text: 'Точная фиксация брекетов на поверхность каждого зуба.' },
+                        { num: 'Шаг 03', title: 'Коррекция', text: 'Плановая активация дуг каждые 4–5 недель до идеального ряда.' }
+                    ]
+                }
+            },
+            protez: {
+                img: 'https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=800&q=80',
+                postKey: 'zirkon-guide',
+                az: {
+                    kicker: 'Ortopedik Stomatologiya',
+                    title: 'Müasir Çıxan və Çıxmayan Protezlər',
+                    desc: 'Çoxsaylı diş itkiləri zamanı ağız boşluğunda rahat oturan, yüngül və estetik protez konstruksiyalarının hazırlanması.',
+                    steps: [
+                        { num: 'Addım 01', title: 'Klinik Müayinə', text: 'Dayanacaq dişlərin və selikli qişanın vəziyyəti qiymətləndirilir.' },
+                        { num: 'Addım 02', title: 'Sınaq Mərhələsi', text: 'Mum bazis üzərində dişlərin düzülüşü və dişləm hündürlüyü yoxlanılır.' },
+                        { num: 'Addım 03', title: 'Təhvil', text: 'Hazır protez ağıza uyğunlaşdırılır və istifadə qaydaları izah edilir.' }
+                    ]
+                },
+                en: {
+                    kicker: 'Prosthodontic Care',
+                    title: 'Fixed & Removable Modern Prosthetics',
+                    desc: 'Lightweight, comfortable, and natural-looking prosthetic solutions designed for multiple missing teeth.',
+                    steps: [
+                        { num: 'Step 01', title: 'Evaluation', text: 'Assessment of supporting teeth and mucosal tissue health.' },
+                        { num: 'Step 02', title: 'Try-In Stage', text: 'Verification of tooth alignment and vertical bite height.' },
+                        { num: 'Step 03', title: 'Delivery', text: 'Final fitting, comfort adjustment, and care instructions.' }
+                    ]
+                },
+                ru: {
+                    kicker: 'Ортопедическая стоматология',
+                    title: 'Современное съёмное и несъёмное протезирование',
+                    desc: 'Лёгкие, комфортные и эстетичные ортопедические конструкции при частичном или полном отсутствии зубов.',
+                    steps: [
+                        { num: 'Шаг 01', title: 'Осмотр', text: 'Оценка состояния опорных зубов и слизистой оболочки.' },
+                        { num: 'Шаг 02', title: 'Примерка', text: 'Проверка постановки зубов и высоты прикуса.' },
+                        { num: 'Шаг 03', title: 'Сдача работы', text: 'Точная подгонка конструкции и рекомендации по уходу.' }
+                    ]
+                }
+            },
+            estetika: {
+                img: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80',
+                postKey: 'zirkon-guide',
+                az: {
+                    kicker: 'Estetik Stomatologiya',
+                    title: 'Bədii Restavrasiya və Gülüş Estetikası',
+                    desc: 'Qırılmış, rəngi dəyişmiş və ya aralıqlı dişlərin bir seansda təbii diş toxumasından seçilməyən materiallarla bərpası.',
+                    steps: [
+                        { num: 'Addım 01', title: 'Rəng Seçimi', text: 'Təbii işıq altında diş minasının çalarları müəyyən edilir.' },
+                        { num: 'Addım 02', title: 'Qat-qat Bərpa', text: 'Nanokompozit materiallarla dişin təbii relyefi formalaşdırılır.' },
+                        { num: 'Addım 03', title: 'Cilalama', text: 'Güzgü parıltısı verilərək diş daşlarının yığılmasının qarşısı alınır.' }
+                    ]
+                },
+                en: {
+                    kicker: 'Aesthetic Dentistry',
+                    title: 'Artistic Composite Restoration',
+                    desc: 'Single-visit repair of chipped, discolored, or spaced teeth using layered nanohybrid materials that mimic natural enamel.',
+                    steps: [
+                        { num: 'Step 01', title: 'Shade Match', text: 'Enamel tones matched under natural daylight spectrum.' },
+                        { num: 'Step 02', title: 'Layering', text: 'Anatomical contours sculpted layer by layer.' },
+                        { num: 'Step 03', title: 'Polishing', text: 'High-gloss finish to prevent plaque accumulation.' }
+                    ]
+                },
+                ru: {
+                    kicker: 'Эстетическая стоматология',
+                    title: 'Художественная реставрация и эстетика улыбки',
+                    desc: 'Восстановление сколов, формы и оттенка зубов за один визит материалами, неотличимыми от природной эмали.',
+                    steps: [
+                        { num: 'Шаг 01', title: 'Подбор оттенка', text: 'Определение тона эмали при естественном освещении.' },
+                        { num: 'Шаг 02', title: 'Послойная лепка', text: 'Воссоздание природного рельефа зуба нанокомпозитом.' },
+                        { num: 'Шаг 03', title: 'Полировка', text: 'Зеркальный блеск для защиты от налёта и пигментации.' }
+                    ]
+                }
+            }
+        };
+
+        const blogPosts = [
+            {
+                key: 'zirkon-guide',
+                img: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=80',
+                author: 'Dr. Ləman Quliyeva',
+                az: {
+                    cat: 'Xidmət İzahı • Zirkon',
+                    title: 'Zirkon diş qapaqları necə hazırlanır və nə qədər xidmət edir?',
+                    excerpt: 'Metal-keramikadan fərqli olaraq zirkon konstruksiyaların diş ətinə uyğunluğu və estetik üstünlükləri.',
+                    body: `<p>Zirkon qapaqlar müasir ortopedik stomatologiyada həm ön, həm də çeynəmə dişlərinin bərpası üçün ən çox seçilən konstruksiyadır. Tərkibində metal olmadığı üçün diş ətində tündləşmə və allergik reaksiya yaratmır.</p>
+                    <div class="checklist-card"><strong>Zirkon qapaqların üstünlükləri:</strong><ul>
+                    <li>Təbii diş minası kimi işığı keçirir və süni görünmür.</li>
+                    <li>Dişlərin minimal yonulması kifayət edir.</li>
+                    <li>Düzgün gigiyena zamanı 15–20 il və daha çox xidmət edir.</li>
+                    </ul></div><h2>Hazırlanma müddəti</h2><p>STOMA DENT klinikasında zirkon konstruksiyalar fərdi ölçü əsasında 5–7 iş günü ərzində hazırlanaraq pasiyentə təhvil verilir.</p>`
+                },
+                en: {
+                    cat: 'Treatment Guide • Zirconia',
+                    title: 'How are zirconia crowns made and how long do they last?',
+                    excerpt: 'Biocompatibility with gum tissue and optical translucency compared to traditional metal-ceramic crowns.',
+                    body: `<p>Zirconia crowns are the gold standard in modern prosthodontics for both anterior and posterior teeth. Being 100% metal-free, they eliminate gray gum margins and allergic reactions.</p>
+                    <div class="checklist-card"><strong>Key advantages of zirconia:</strong><ul>
+                    <li>Transmits natural light just like real tooth enamel.</li>
+                    <li>Requires minimal tooth structure reduction.</li>
+                    <li>Lasts 15–20+ years with proper oral hygiene.</li>
+                    </ul></div><h2>Turnaround Time</h2><p>At STOMA DENT, custom zirconia restorations are crafted and fitted within 5 to 7 business days.</p>`
+                },
+                ru: {
+                    cat: 'Разбор услуги • Цирконий',
+                    title: 'Как изготавливаются циркониевые коронки и сколько они служат?',
+                    excerpt: 'Биосовместимость с десной и естественная прозрачность по сравнению с металлокерамикой.',
+                    body: `<p>Циркониевые коронки — золотой стандарт современной ортопедии для передних и жевательных зубов. Отсутствие металла исключает синюшность десны и аллергию.</p>
+                    <div class="checklist-card"><strong>Преимущества диоксида циркония:</strong><ul>
+                    <li>Пропускает свет аналогично натуральной эмали зуба.</li>
+                    <li>Требует минимальной обточки тканей зуба.</li>
+                    <li>Служит 15–20 лет и более при регулярной гигиене.</li>
+                    </ul></div><h2>Сроки изготовления</h2><p>В клинике STOMA DENT индивидуальные циркониевые конструкции изготавливаются за 5–7 рабочих дней.</p>`
+                }
+            },
+            {
+                key: 'implant-guide',
+                img: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=80',
+                author: 'Dr. Tural Əliyev',
+                az: {
+                    cat: 'Xidmət İzahı • İmplant',
+                    title: 'İmplant qoyulması ağrılıdırmı? Addım-addım əməliyyat prosesi',
+                    excerpt: 'Müayinədən başlayaraq implantın sümüyə yerləşdirilməsi və daimi dişin bərkidilməsinə qədər.',
+                    body: `<p>Pasiyentlərin əksəriyyəti implant əməliyyatından çəkinir, lakin müasir yerli anesteziya vasitələri proseduru adi plomb qoyulmasından daha rahat edir.</p>
+                    <div class="checklist-card"><strong>Əməliyyat mərhələləri:</strong><ul>
+                    <li><strong>1. Müayinə:</strong> Sümük qalınlığı yoxlanılır və uyğun implant ölçüsü seçilir.</li>
+                    <li><strong>2. Yerləşdirmə:</strong> 15–20 dəqiqə ərzində titan vint sümüyə yerləşdirilir.</li>
+                    <li><strong>3. Bərpa dövrü:</strong> 2–3 ay ərzində implant sümüklə tam birləşir və üzərinə zirkon diş qoyulur.</li>
+                    </ul></div><h2>Kimlərə implant qoyula bilər?</h2><p>18 yaşından yuxarı, ciddi sistemik əks-göstərişi olmayan hər bir pasiyentə fərdi müalicə planı əsasında implant tətbiq oluna bilər.</p>`
+                },
+                en: {
+                    cat: 'Treatment Guide • Implants',
+                    title: 'Is dental implant surgery painful? Step-by-step walkthrough',
+                    excerpt: 'From 3D bone evaluation to painless placement and final zirconia crown attachment.',
+                    body: `<p>Many patients feel anxious before implant surgery, yet modern local anesthetics make the procedure more comfortable than a routine filling.</p>
+                    <div class="checklist-card"><strong>Surgical milestones:</strong><ul>
+                    <li><strong>1. Diagnostics:</strong> Bone density and thickness measured on 3D scan.</li>
+                    <li><strong>2. Placement:</strong> Titanium fixture placed in 15–20 minutes.</li>
+                    <li><strong>3. Restoration:</strong> After 2–3 months of healing, the final crown is secured.</li>
+                    </ul></div><h2>Who is a candidate?</h2><p>Any adult patient over 18 without severe systemic contraindications can receive implants under an individualized plan.</p>`
+                },
+                ru: {
+                    cat: 'Разбор услуги • Имплантация',
+                    title: 'Больно ли ставить имплант? Пошаговый разбор операции',
+                    excerpt: 'От 3D-диагностики костной ткани до установки импланта и фиксации постоянной коронки.',
+                    body: `<p>Многие пациенты опасаются имплантации, однако современная местная анестезия делает процедуру комфортнее обычного лечения кариеса.</p>
+                    <div class="checklist-card"><strong>Этапы процедуры:</strong><ul>
+                    <li><strong>1. Диагностика:</strong> Оценка толщины кости и выбор размера импланта.</li>
+                    <li><strong>2. Установка:</strong> Титановый имплант устанавливается за 15–20 минут.</li>
+                    <li><strong>3. Протезирование:</strong> Через 2–3 месяца фиксируется постоянная циркониевая коронка.</li>
+                    </ul></div><h2>Кому подходит имплантация?</h2><p>Любому пациенту старше 18 лет при отсутствии строгих системных противопоказаний.</p>`
+                }
+            },
+            {
+                key: 'breket-guide',
+                img: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=80',
+                author: 'Dr. Orxan Məmmədov',
+                az: {
+                    cat: 'Xidmət İzahı • Ortodontiya',
+                    title: 'Breket müalicəsi zamanı dişlərə necə qulluq etmək lazımdır?',
+                    excerpt: 'Ortodontik aparat taxan pasiyentlər üçün gündəlik gigiyena və qidalanma tövsiyələri.',
+                    body: `<p>Breket sistemi dişləri ideal sıraya gətirərkən ağız boşluğunun gigiyenasına xüsusi diqqət yetirmək vacibdir.</p>
+                    <div class="checklist-card"><strong>Gündəlik qulluq qaydaları:</strong><ul>
+                    <li>Hər yeməkdən sonra V-formalı ortodontik fırça ilə breketlərin ətrafını təmizləyin.</li>
+                    <li>Axşamlar irriqator və dişarası fırçalardan istifadə edin.</li>
+                    <li>Çox bərk və yapışqan qidalardan uzaq durun.</li>
+                    </ul></div><h2>Müayinə intervalları</h2><p>Ortodontik nəzarət üçün ayda bir dəfə həkim qəbuluna gəlmək müalicənin vaxtında tamamlanmasını təmin edir.</p>`
+                },
+                en: {
+                    cat: 'Treatment Guide • Orthodontics',
+                    title: 'How to care for your teeth during braces treatment?',
+                    excerpt: 'Daily hygiene tools, irrigator usage, and dietary tips for orthodontic patients.',
+                    body: `<p>While braces align your smile, maintaining thorough plaque control around brackets keeps enamel strong and healthy.</p>
+                    <div class="checklist-card"><strong>Daily care checklist:</strong><ul>
+                    <li>Brush after every meal using an orthodontic V-cut toothbrush.</li>
+                    <li>Use a water flosser (irrigator) and interdental brushes every evening.</li>
+                    <li>Avoid overly hard or sticky foods that can detach brackets.</li>
+                    </ul></div><h2>Follow-up schedule</h2><p>Monthly orthodontic check-ups keep tooth movement predictable and on schedule.</p>`
+                },
+                ru: {
+                    cat: 'Разбор услуги • Ортодонтия',
+                    title: 'Как ухаживать за зубами во время ношения брекетов?',
+                    excerpt: 'Ежедневная гигиена, использование ирригатора и рекомендации по питанию.',
+                    body: `<p>Во время ортодонтического лечения тщательная гигиена вокруг замочков защищает эмаль от налёта и кариеса.</p>
+                    <div class="checklist-card"><strong>Правила ежедневного ухода:</strong><ul>
+                    <li>Чистите зубы после каждого приёма пищи ортодонтической V-образной щёткой.</li>
+                    <li>Вечером используйте ирригатор и межзубные ёршики.</li>
+                    <li>Исключите слишком твёрдую и вязкую пищу.</li>
+                    </ul></div><h2>График осмотров</h2><p>Посещение ортодонта раз в месяц обеспечивает плановое и своевременное завершение лечения.</p>`
+                }
+            }
+        ];
+
+        function renderServicePanel(key) {
+            currentService = key;
+            const raw = serviceDetails[key];
+            if (!raw) return;
+            const data = raw[currentLang];
+            const t = i18n[currentLang];
+
+            const html = `
+                <div class="srv-panel-header">
+                    <div>
+                        <div class="sec-kicker">${data.kicker}</div>
+                        <h3 style="font-size:28px;margin-bottom:12px;">${data.title}</h3>
+                        <p style="font-size:15px;color:var(--text-secondary);margin-bottom:22px;">${data.desc}</p>
+                        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                            <button class="btn-red" onclick="openBooking('${data.title.replace(/'/g, "\'")}')">${t.btn_book}</button>
+                            <button class="btn-ghost" onclick="openPost('${raw.postKey}')">${t.btn_read_full}</button>
+                        </div>
+                    </div>
+                    <div class="srv-panel-img">
+                        <img src="${raw.img}" alt="${data.title}">
+                    </div>
+                </div>
+                <div class="step-boxes">
+                    ${data.steps.map(s => `
+                        <div class="step-box">
+                            <span class="step-badge">${s.num}</span>
+                            <h4 style="font-size:16px;margin-bottom:6px;">${s.title}</h4>
+                            <p style="font-size:13.5px;color:var(--text-secondary);">${s.text}</p>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+
+            ['service-panel-home', 'service-panel-full'].forEach(id => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                el.classList.add('switching');
+                setTimeout(() => {
+                    el.innerHTML = html;
+                    el.classList.remove('switching');
+                }, 140);
+            });
+        }
+
+        function renderDoctors() {
+            const t = i18n[currentLang];
+            const cardsHtml = doctorsData.map(doc => `
+                <div class="doc-card">
+                    <div class="doc-img-wrap">
+                        <img src="${doc.img}" alt="${doc.name}">
+                        <span class="doc-spec-pill">${doc.spec[currentLang]}</span>
+                    </div>
+                    <div class="doc-body">
+                        <h3>${doc.name}</h3>
+                        <p>${doc.bio[currentLang]}</p>
+                        <button class="btn-red" style="width:100%;justify-content:center;" onclick="openBooking('${doc.name}')">${t.doc_btn}</button>
+                    </div>
+                </div>
+            `).join('');
+
+            const g1 = document.getElementById('doctors-grid-home');
+            const g2 = document.getElementById('doctors-grid-full');
+            if (g1) g1.innerHTML = cardsHtml;
+            if (g2) g2.innerHTML = cardsHtml;
+        }
+
+        function renderCases() {
+            const t = i18n[currentLang];
+            const container = document.getElementById('ba-grid-container');
+            if (!container) return;
+            container.innerHTML = casesData.map(item => `
+                <div class="ba-card">
+                    <div class="ba-images">
+                        <div class="ba-frame">
+                            <span class="ba-tag">${t.tag_before}</span>
+                            <img src="${item.beforeImg}" alt="${t.tag_before}">
+                        </div>
+                        <div class="ba-frame">
+                            <span class="ba-tag after">${t.tag_after}</span>
+                            <img src="${item.afterImg}" alt="${t.tag_after}">
+                        </div>
+                    </div>
+                    <h3 style="font-size:21px;margin-bottom:6px;">${item.title[currentLang]}</h3>
+                    <p style="font-size:14px;color:var(--text-secondary);">${item.meta[currentLang]}</p>
+                </div>
+            `).join('');
+        }
+
+        function renderBlogLists() {
+            const t = i18n[currentLang];
+            const html = blogPosts.map(post => {
+                const content = post[currentLang];
+                return `
+                    <div class="post-card" onclick="openPost('${post.key}')">
+                        <div class="post-cover">
+                            <img src="${post.img}" alt="${content.title}">
+                        </div>
+                        <div class="post-content">
+                            <div>
+                                <div class="post-cat">${content.cat}</div>
+                                <h3>${content.title}</h3>
+                                <p>${content.excerpt}</p>
+                            </div>
+                            <div class="post-meta">
+                                <span>${post.author}</span>
+                                <span>${t.read_more}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            const b1 = document.getElementById('blog-grid-home');
+            const b2 = document.getElementById('blog-grid-full');
+            if (b1) b1.innerHTML = html;
+            if (b2) b2.innerHTML = html;
+        }
+
+        function renderSinglePost(key) {
+            currentPostKey = key;
+            const post = blogPosts.find(p => p.key === key) || blogPosts[0];
+            const content = post[currentLang];
+            const t = i18n[currentLang];
+
+            const reader = document.getElementById('post-reader-body');
+            if (!reader) return;
+
+            reader.innerHTML = `
+                <div class="post-cat">${content.cat}</div>
+                <h1 style="font-size:clamp(28px,3.6vw,40px);margin-bottom:10px;">${content.title}</h1>
+                <div style="font-size:14px;color:var(--text-muted);margin-bottom:24px;">${post.author}</div>
+                <img src="${post.img}" alt="${content.title}" style="width:100%;border-radius:18px;max-height:400px;object-fit:cover;margin-bottom:26px;">
+                ${content.body}
+                <div style="margin-top:34px;padding-top:24px;border-top:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
+                    <span style="font-weight:700;">${t.post_cta_q}</span>
+                    <button class="btn-red" onclick="openBooking('${content.title.replace(/'/g, "\'")}')">${t.post_cta_btn}</button>
+                </div>
+            `;
+        }
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+
+            const dict = i18n[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.innerHTML = dict[key];
+                }
+            });
+
+            const nameInput = document.getElementById('input-name');
+            const topicInput = document.getElementById('booking-topic');
+            if (nameInput) nameInput.placeholder = dict.form_name_ph;
+            if (topicInput && !topicInput.value) topicInput.placeholder = dict.form_topic_ph;
+
+            renderServicePanel(currentService);
+            renderDoctors();
+            renderCases();
+            renderBlogLists();
+            renderSinglePost(currentPostKey);
+        }
+
+        function selectService(key) {
+            document.querySelectorAll('.srv-item-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.srv === key);
+            });
+            renderServicePanel(key);
+        }
+
+        function goPage(pageName) {
+            document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
+            const target = document.getElementById('view-' + pageName);
+            if (target) target.classList.add('active');
+
+            document.querySelectorAll('.nav-tab').forEach(t => {
+                t.classList.toggle('active', t.dataset.tab === pageName);
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            setTimeout(triggerReveals, 80);
+        }
+
+        function openPost(key) {
+            renderSinglePost(key);
+            goPage('post');
+        }
+
+        function openBooking(topic = '') {
+            document.getElementById('booking-overlay').classList.add('open');
+            const topicEl = document.getElementById('booking-topic');
+            if (topic) {
+                topicEl.value = topic;
+            } else {
+                topicEl.value = '';
+                topicEl.placeholder = i18n[currentLang].form_topic_ph;
+            }
+        }
+
+        function closeBooking() {
+            document.getElementById('booking-overlay').classList.remove('open');
+        }
+
+        function handleBooking(e) {
+            e.preventDefault();
+            closeBooking();
+            showToast(i18n[currentLang].toast_ok);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            document.getElementById('toast-text').textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3800);
+        }
+
+        function triggerReveals() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        }
+
+        window.addEventListener('scroll', () => {
+            const hdr = document.getElementById('main-header');
+            if (hdr) hdr.classList.toggle('scrolled', window.scrollY > 12);
+        });
+
+        // Initialize default AZ state
+        setLanguage('az');
+        triggerReveals();
+    </script>
+</body>
+</html>
